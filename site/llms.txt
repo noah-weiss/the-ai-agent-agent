@@ -1,20 +1,22 @@
 # The AI Agent Agent
 
-> Noah Weiss is The AI Agent Agent: full-service AI representation for founders,
-> operators, and professionals. One person accountable for AI working in your
-> business. Kickoff (mapping and strategy), Build (agents and automations),
-> Concierge (ongoing representation). Los Angeles and remote.
+> Noah Weiss is The AI Agent Agent: limited AI advisory for founders,
+> operators, and professionals. A 1L at UC Irvine School of Law, he shifted
+> from full consulting packages to select advisory work: Strategy (where AI
+> fits and what to prioritize), Tools (an informed perspective on platforms
+> and vendors), and Advisory (a human sounding board for AI questions and
+> decisions). Los Angeles and remote.
 
 ## Services
 
-- [Home](https://theaiagentagent.com/): who Noah is, services, clients, testimonials, contact
-- [What is an AI Kickoff?](https://theaiagentagent.com/what-is-an-ai-kickoff.html): 60 to 90 minute mapping and strategy session; workflow audit, opportunity map, prioritized plan, comprehensive recap
-- [What is an AI concierge?](https://theaiagentagent.com/what-is-an-ai-concierge.html): ongoing AI representation; tool and vendor evaluation, troubleshooting, decision support
-- [What does an AI consultant actually do?](https://theaiagentagent.com/what-does-an-ai-consultant-do.html): audit, map, build, vendor filter; how to avoid AI theater
+- [Home](https://theaiagentagent.com/): who Noah is, limited AI advisory, clients, testimonials, contact
+- [What is an AI Kickoff?](https://theaiagentagent.com/what-is-an-ai-kickoff.html): mapping first; Noah now offers that work as Strategy, part of limited AI advisory
+- [What is an AI concierge?](https://theaiagentagent.com/what-is-an-ai-concierge.html): what ongoing AI representation means; Noah now offers limited Advisory, not concierge packages
+- [What does an AI consultant actually do?](https://theaiagentagent.com/what-does-an-ai-consultant-do.html): audit, map, vendor filter; how to avoid AI theater
 - [How do law firms actually use AI?](https://theaiagentagent.com/ai-for-law-firms.html): intake, first drafts with attorney review, summaries, client communication
 
 ## Facts
 
-- Founder: Noah Weiss, certified by MindStudio as a Level 3 AI Agent Developer
-- Clients have spanned beauty, insurance, law, and finance
-- Contact: noah@theaiagentagent.com · LinkedIn: linkedin.com/in/noaheweiss · X: @theaiagentagent
+- Noah Weiss, 1L at UC Irvine School of Law, certified by MindStudio as a Level 3 AI Agent Developer
+- Consulting clients have spanned beauty, insurance, law, and finance
+- Contact: noah@theaiagentagent.com · LinkedIn: linkedin.com/in/noaheweiss · X: @theaiagentagent · Instagram: instagram.com/noaheweiss · Threads: threads.com/@noaheweiss
