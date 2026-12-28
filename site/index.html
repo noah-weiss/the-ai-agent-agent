@@ -7,7 +7,7 @@
   <meta name="description" content="Noah Weiss is The AI Agent Agent. Limited AI advisory: Strategy, Tools, Advisory. Los Angeles and remote.">
   <link rel="canonical" href="https://theaiagentagent.com/">
   <meta property="og:title" content="The AI Agent Agent">
-  <meta property="og:description" content="I make AI your superpower. Limited AI advisory for founders, operators, and professionals.">
+  <meta property="og:description" content="Noah Weiss helps founders, operators, and professionals figure out where AI fits, which tools are worth paying for, and what to ignore.">
   <meta property="og:url" content="https://theaiagentagent.com/">
   <meta property="og:type" content="website">
   <meta property="og:image" content="https://theaiagentagent.com/assets/og-image.jpg">
@@ -15,7 +15,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="The AI Agent Agent">
-  <meta name="twitter:description" content="I make AI your superpower. Limited AI advisory for founders, operators, and professionals.">
+  <meta name="twitter:description" content="Noah Weiss helps founders, operators, and professionals figure out where AI fits, which tools are worth paying for, and what to ignore.">
   <meta name="twitter:image" content="https://theaiagentagent.com/assets/og-image.jpg">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -894,6 +894,17 @@
     }
 
     /* Services goes horizontal on wide desktops: cards in a row, clear of the nav */
+    @media (min-width: 900px) and (max-width: 1279px) {
+      .panel.who { width: 48vw; }
+      .panel.who .portrait { width: 5.5rem; height: 6.7rem; }
+      .panel.who .roster-photo { margin-bottom: 0.8rem; }
+      .panel.who .roster-photo figcaption { display: none; }
+    }
+
+    @media (min-width: 900px) and (max-width: 1279px) and (max-height: 760px) {
+      .panel.who .portrait { width: 4rem; height: 4.9rem; }
+    }
+
     @media (min-width: 1280px) {
       .panel.who { width: min(46rem, 52vw); }
       .who-grid {
@@ -934,7 +945,7 @@
       .panel { max-height: calc(100vh - 10rem); }
     }
 
-    /* Compact numbered nav on mobile: same concept, one wrapping row,
+    /* Compact nav on mobile: one sticky row,
        so the value proposition lands inside the first viewport */
     @media (max-width: 899px) {
       .site-header { padding-top: max(0.7rem, env(safe-area-inset-top)); padding-bottom: 0.35rem; }
@@ -945,25 +956,25 @@
       .layout > * { min-width: 0; }
       .nav {
         flex-direction: row;
-        flex-wrap: wrap;
-        gap: 0 1.2rem;
-        margin: 0.2rem 0 0.15rem;
-        width: 100%;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        gap: 0;
+        margin: 0.2rem calc(-1 * var(--pad)) 0;
         position: sticky;
         top: 0;
         z-index: 22;
-        padding: 0.15rem 0 0.35rem;
-        background: linear-gradient(180deg, rgba(11, 107, 58, 0.94), rgba(11, 107, 58, 0.78));
+        padding: 0.15rem var(--pad);
+        background: var(--green);
       }
       .nav button {
-        font-size: 1.22rem;
+        font-size: 1.08rem;
         line-height: 1.2;
         letter-spacing: -0.01em;
         padding: 0.5rem 0;
         min-height: 44px;
         white-space: nowrap;
       }
-      .nav button::before { font-size: 0.68rem; margin-right: 0.4rem; }
+      .nav button::before { display: none; }
       .nav button.active::after { margin-top: 0.15rem; }
       .ghost { display: none; }
       .panel-inner {
@@ -975,8 +986,7 @@
     }
 
     @media (max-width: 380px) {
-      .nav { gap: 0 1rem; }
-      .nav button { font-size: 1.15rem; }
+      .nav button { font-size: 1rem; }
       .cta { padding: 0.7rem 1.1rem; font-size: 0.9rem; }
       .portrait { width: 5.5rem; height: 6.7rem; }
       .panel h1.lede { font-size: 1.42rem; }
@@ -1052,8 +1062,9 @@
           </figure>
           <div class="who-copy">
             <h1 class="lede">Noah Weiss is The AI Agent Agent.</h1>
-            <p>I make AI your superpower.</p>
-            <p>I’m now a 1L at UC Irvine School of Law, shifting from consulting services to limited AI advisory work.</p>
+            <p>Everyone in LA wants an agent. I’m the one you call about AI.</p>
+            <p>I help founders, operators, and professionals figure out where AI fits in their work, which tools are worth paying for, and what to ignore.</p>
+            <p>I take on select advisory work alongside law school at UC Irvine.</p>
             <div class="cta-row">
               <a class="cta primary" href="#contact" data-goto="contact">INQUIRE ABOUT ADVISORY</a>
             </div>
