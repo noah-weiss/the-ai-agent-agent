@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0b6b3a">
-  <meta name="description" content="Noah Weiss is The AI Agent Agent. Limited AI advisory. Kickoff, Build, Concierge. Los Angeles and remote.">
+  <meta name="description" content="Noah Weiss is The AI Agent Agent. Limited AI advisory: Strategy, Tools, Advisory. Los Angeles and remote.">
   <link rel="canonical" href="https://theaiagentagent.com/">
   <meta property="og:title" content="The AI Agent Agent">
   <meta property="og:description" content="I make AI your superpower. Limited AI advisory for founders, operators, and professionals.">
@@ -20,7 +20,7 @@
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-  <title>The AI Agent Agent · AI Consultant in Los Angeles · Noah Weiss</title>
+  <title>The AI Agent Agent · Limited AI Advisory · Noah Weiss</title>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -29,7 +29,7 @@
         "@type": "ProfessionalService",
         "@id": "https://theaiagentagent.com/#business",
         "name": "The AI Agent Agent",
-        "description": "Limited AI advisory for founders, operators, and professionals. Kickoff, Build, Concierge.",
+        "description": "Limited AI advisory for founders, operators, and professionals. Strategy, Tools, Advisory.",
         "url": "https://theaiagentagent.com/",
         "email": "noah@theaiagentagent.com",
         "founder": { "@id": "https://theaiagentagent.com/#noah" },
@@ -39,14 +39,15 @@
           { "@type": "Country", "name": "United States" }
         ],
         "serviceType": [
-          "AI consulting",
-          "AI training",
-          "AI workflow automation",
-          "AI agent development"
+          "AI advisory",
+          "AI strategy",
+          "AI tool evaluation"
         ],
         "sameAs": [
           "https://www.linkedin.com/in/noaheweiss",
-          "https://x.com/theaiagentagent"
+          "https://x.com/theaiagentagent",
+          "https://www.instagram.com/noaheweiss/",
+          "https://www.threads.com/@noaheweiss"
         ],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
@@ -57,8 +58,8 @@
               "position": 1,
               "itemOffered": {
                 "@type": "Service",
-                "name": "AI Kickoff",
-                "description": "Advice on where AI fits and what to prioritize. An audit of where you are, a map of the workflows that matter, and a clear plan for where to go next, with a comprehensive recap. Direction, not ongoing representation."
+                "name": "Strategy",
+                "description": "Advice on where AI fits and what to prioritize. Workflow review, opportunity map, prioritized plan, next steps."
               }
             },
             {
@@ -66,8 +67,8 @@
               "position": 2,
               "itemOffered": {
                 "@type": "Service",
-                "name": "Build",
-                "description": "Scoped workflows and agents when the map says something needs to exist. Automations and systems that remove real grunt work."
+                "name": "Tools",
+                "description": "An informed perspective on the tools and systems you're considering. Tool selection, workflow guidance, vendor evaluation."
               }
             },
             {
@@ -75,8 +76,8 @@
               "position": 3,
               "itemOffered": {
                 "@type": "Service",
-                "name": "AI Concierge",
-                "description": "Ongoing AI representation across tools, workflows, vendors, and decisions. Bespoke and hands-on."
+                "name": "Advisory",
+                "description": "A human sounding board for your AI questions and decisions. Strategic guidance, second opinions, decision support, practical perspective."
               }
             }
           ]
@@ -109,10 +110,11 @@
         "@id": "https://theaiagentagent.com/#noah",
         "name": "Noah Weiss",
         "jobTitle": "The AI Agent Agent",
-        "description": "Noah Weiss is The AI Agent Agent, a personal AI concierge in Los Angeles. He becomes your agent for all things AI.",
+        "description": "Noah Weiss is The AI Agent Agent. A 1L at UC Irvine School of Law, he offers limited AI advisory for founders, operators, and professionals.",
         "url": "https://theaiagentagent.com/",
         "worksFor": { "@id": "https://theaiagentagent.com/#business" },
         "alumniOf": { "@type": "CollegeOrUniversity", "name": "University of California, Santa Barbara" },
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "UC Irvine School of Law" },
         "hasCredential": {
           "@type": "EducationalOccupationalCredential",
           "name": "Level 3 AI Agent Developer",
@@ -127,7 +129,9 @@
         ],
         "sameAs": [
           "https://www.linkedin.com/in/noaheweiss",
-          "https://x.com/theaiagentagent"
+          "https://x.com/theaiagentagent",
+          "https://www.instagram.com/noaheweiss/",
+          "https://www.threads.com/@noaheweiss"
         ]
       },
       {
@@ -579,6 +583,7 @@
 
     /* Contact CTA */
     .cta-row { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+    .cta-row + p { margin-top: 0.85rem; }
 
     .cta {
       display: inline-block;
@@ -675,6 +680,23 @@
       text-decoration: underline;
       text-underline-offset: 0.15em;
       min-height: 32px;
+      display: inline-flex;
+      align-items: center;
+    }
+
+    .social-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 1rem;
+      margin-bottom: 0.9rem;
+    }
+    .social-nav a {
+      color: rgba(255, 255, 255, 0.65);
+      font-size: 0.8rem;
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+      min-height: 32px;
+      min-width: 32px;
       display: inline-flex;
       align-items: center;
     }
@@ -823,6 +845,7 @@
     .nav button:focus-visible,
     .cta:focus-visible,
     .panel a:focus-visible,
+    .site-footer a:focus-visible,
     .logo-link:focus-visible {
       outline: 2px solid var(--mint);
       outline-offset: 3px;
@@ -864,8 +887,8 @@
 
   <div class="ticker" aria-hidden="true">
     <div class="ticker-track">
-      <span>The AI Agent Agent · Limited AI advisory · I make AI your superpower · Kickoff · Build · Concierge · Los Angeles · Everywhere · © 2026 The AI Agent Agent ·</span>
-      <span>The AI Agent Agent · Limited AI advisory · I make AI your superpower · Kickoff · Build · Concierge · Los Angeles · Everywhere · © 2026 The AI Agent Agent ·</span>
+      <span>The AI Agent Agent · Limited AI advisory · I make AI your superpower · Strategy · Tools · Advisory · Los Angeles · Everywhere · © 2026 The AI Agent Agent ·</span>
+      <span>The AI Agent Agent · Limited AI advisory · I make AI your superpower · Strategy · Tools · Advisory · Los Angeles · Everywhere · © 2026 The AI Agent Agent ·</span>
     </div>
   </div>
 
@@ -909,7 +932,7 @@
         <img class="portrait" src="assets/noah-avatar.jpg" alt="Noah Weiss, The AI Agent Agent" onerror="this.remove()">
         <h1 class="lede">Noah Weiss is The AI Agent Agent.</h1>
         <p>I make AI your superpower.</p>
-        <p>I’m now a law student at UC Irvine School of Law, shifting from consulting services to limited AI advisory work.</p>
+        <p>I’m now a 1L at UC Irvine School of Law, shifting from consulting services to limited AI advisory work.</p>
         <div class="cta-row">
           <a class="cta primary" href="#contact" data-goto="contact">INQUIRE ABOUT ADVISORY</a>
         </div>
@@ -989,6 +1012,8 @@
         <div class="cta-row">
           <a class="cta primary" href="https://www.linkedin.com/in/noaheweiss" target="_blank" rel="noopener">LinkedIn</a>
           <a class="cta" href="https://x.com/theaiagentagent" target="_blank" rel="noopener">X @theaiagentagent</a>
+          <a class="cta" href="https://www.instagram.com/noaheweiss/" target="_blank" rel="noopener">Instagram</a>
+          <a class="cta" href="https://www.threads.com/@noaheweiss" target="_blank" rel="noopener">Threads</a>
           <a class="cta" href="mailto:noah@theaiagentagent.com">noah@theaiagentagent.com</a>
         </div>
         <p>Let's get after it.</p>
@@ -1001,6 +1026,12 @@
         <a href="/what-is-an-ai-concierge.html">What is an AI concierge?</a>
         <a href="/what-does-an-ai-consultant-do.html">What does an AI consultant do?</a>
         <a href="/ai-for-law-firms.html">AI for law firms</a>
+      </nav>
+      <nav class="social-nav" aria-label="Social">
+        <a href="https://www.linkedin.com/in/noaheweiss" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://x.com/theaiagentagent" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/noaheweiss/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.threads.com/@noaheweiss" target="_blank" rel="noopener">Threads</a>
       </nav>
       © 2026 The AI Agent Agent
     </footer>
@@ -1100,7 +1131,16 @@
     }
   });
 
-  show('who');
+  function sectionFromHash() {
+    var hash = (location.hash || '').replace('#', '');
+    return panels[hash] ? hash : 'who';
+  }
+
+  window.addEventListener('hashchange', function () {
+    show(sectionFromHash());
+  });
+
+  show(sectionFromHash());
 })();
 </script>
 </body>
